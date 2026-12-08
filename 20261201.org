@@ -1,4 +1,4 @@
-#+TITLE: <2026-11-24 k>
+#+TITLE: <2026-12-01 k>
 
 * Jelen
 ** Helyben
@@ -12,7 +12,6 @@
 - SzÁr
 - BrGá
 - BaTa
-- ZKKA
 - GrZo
 - KaPé
 
@@ -20,6 +19,7 @@
 
 ** Nincs
 - GöMi
+- ZKKA szabin
 
 * BorderEye
 Jelentés leadás!
