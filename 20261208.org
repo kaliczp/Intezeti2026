@@ -1,0 +1,131 @@
+#+TITLE: <2026-12-08 k>
+
+* Jelen
+** Helyben
+- KiGé
+- HoTi
+- SzBo
+- CzKo
+- PrPé
+- KiBa
+- SzÁr
+- BrGá
+- BaTa
+- ZKKA
+- GrZo
+- KaPé
+
+** Online
+
+** Nincs
+- GöMi
+- HeAn Utazott, védés megbeszélés közben jött.
+
+* Frank Norbert
+Koloszár
+
+December 31 éjféllel megszűnik a teljes kari vezetés mandátuma.
+Norbi a dékán. Mindenkinek lejár a megbizatása.
+
+Január 1-ével megbízások lesznek. Megbízott intézet igazgató Kornél
+lesz, pályázat kiírásra kerül. Minden kiírásban benne lesz a dékáni
+pályázatra a hivatkozás!
+
+Kari vacsora.
+
+Január végére kari összdolgozói.
+
+Kornél: Meddig? A rektor egységes határidőket szeretne megadni. Norbi a
+legkorábbi időpontig szeretné. Egy hétvége a pályázat összeállítása
+szerinte. Bíráló bizottságokat szívesen összehívja.
+
+Intézet nevét szeretnénk-e megváltoztatni?
+
+Géza: Szeretne-e átstruktúrálást? Mi vagyunk a műszaki, vadas,
+környezet és természetvédelem, erdőgazdálkodásos. Első menetben nem
+kíván változtatni. Sok minden függ az új NFT-től. Kutatócsoportok
+ettől független.
+
+* Szakdolgozat, diplomaterv védés
+A dékáni szervezné a védéseket. Nagy felbolydulás feladatkiírás.  Két
+agroerdészeti nem itt fog védeni. A kettő kivételével is nagy a
+létszám.
+
+Ha két nap, melyik két nap és hogyan legyen felosztva? Jobb, ha mi
+teszünk le javaslatot. Helyszínnél is karitanács és vadgazda van
+meghatározva. Géza szerint jó a négyes. Rabi-Horváth Andrea írja a
+leveleket. Sok feszültség adódik.
+
+Földmérőből 20 van. Kb. 10 óra. 21 fő. Hogyan osszuk, essünk túl rajta.
+Egy nap két bizottság. Elég nehéz logisztikázni.
+
+Két bizottság mehet. Titkár a fiatalokkal.
+
+Január 5 (kedd). Házon belül megbeszéltük. 5-től 8-ig bármikor.
+
+Záróvizsgával összekötött védés? Ott a Záróvizsga Bizottság értékel.
+
+- 20 perc egynap
+- 30 perc egynap
+- két bizottság egy nap
+- két bizottság két nap
+
+Két bizottság egy nap.
+
+Az elsősök 35-en vannak.
+
+* Zárás
+** Aláírás megtagadva
+Simon László Richárd volt bent Sopronban. Erdőmérnökként végzett. (15-20 éve)
+Nem akar diplomát szerezni, vagy mégis?
+
+* BorderEye
+Pár apró dolog. Megérkezett a panel, ami a zárókonferencián tönkrement. A héjba beszerelni.
+Qube 640-es alaktrésze. Drón szenzor kapcsolatért felelős.
+
+Az ECW-t nem nézték. Kornél adja.
+
+Rendőröknek bemutatót összerakni, hogy mire vagyunk képesek. Drón, és
+három-öt eredménytermék.
+
+Készített leírást a merevszárnyú adatok feldolgozása step-by-step. Jó lenne
+tovább gyűjteni a tapasztalatokat.
+
+M400-as repült már. Még nem volt komoly próba. L3-hoz másik gimbal
+tartó kell, mint L2...  Jelenleg az L3 marad L1/L2 M350-en. Kettős
+gimbaltartóra sem megy. M400 használatát igazolni.  OTP erdő. Sziklafal.
+
+Hó kérdés. Bánfalvi tesztelés. 2MHz, 4,8 visszaverődsé, mintázatok.
+OTP-hez erdősebb kell. Botankert jó lenne. Lakott terület,
+belterület. Nincs ejtőernyő.  Jobb lenne külterület.
+
+16 repülés, dense forestre van DJI javaslat. MHz nem. 350, 8 vagy 16
+visszaverődsé. 80-120m közötti repülési magasság. 2 repülés kereszt
+irányban!
+
+** OTP erdő
+OTP 330 ha!
+
+M400 négy akksi van. Powerbank töltés? Max egyszer. Vadasparkban lehet
+tölteni. 3/4 órás töltés. Hat aksi kellene. Nagy generátor gyorsan
+tölti. Nagy áramfelvétellel az autós töltés sem segít.
+
+** Informatikai beszerzés
+Kornél írt nekik, rákérdez Zsákai Balázsnál. Úton van, jönni fog. Két
+nagy. Mindenképpen idén jön.
+
+* Tudományos konferencia
+Nemcsak, hogy mára, de péntekig meg van hosszabbítva. Tavaly is
+december elején le kellett adni a cikket. Négy oldal gyorsan összejön.
+
+* Egyebek
+** Védőfelszerelés
+Újból lehet munkavédelmi eszközöket igényelni. Kabát, bakancs, de
+indokolni! Január 8-ig kell indokolni. Tökremenetel és pontos
+indoklás.  Igényeljen.
+
+Bakancs, vízálló nadrág.
+** Nyílt nap
+Holnap Botond és Áron, Ligneumban, standokon kell állni. Hallgatóknak
+szólt. Műszer és kopter kell. Rollap OK. Egységes és jó. Nem tudni
+mekkora hely lesz. Kics repülni és nagy legyen!
